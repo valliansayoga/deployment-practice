@@ -1,0 +1,13 @@
+[project]
+name = "deployment-practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.121.1",
+    "polars>=1.35.2",
+    "ruff>=0.14.4",
+    "scikit-learn>=1.7.2",
+    "sentence-transformers>=5.1.2",
+]
